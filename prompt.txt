@@ -1,0 +1,1 @@
+Read an irregularly sampled vibration series. Identify its underlying trend and estimate the start of any lasting or temporary change.
